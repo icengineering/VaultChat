@@ -1,6 +1,6 @@
-[![Build Status](https://travis-ci.org/interconnectit/Search-Replace-DB.svg?branch=4.0)](https://travis-ci.org/interconnectit/Search-Replace-DB)
+[![Build Status](https://travis-ci.org/interconnectit/reactive-gateway.svg?branch=4.0)](https://travis-ci.org/interconnectit/reactive-gateway)
 
-# Search Replace DB - v4.1.3
+# reactive-gateway
 
 This script was made to aid the process of migrating PHP and MySQL
 based websites. Works with most common CMSes.
@@ -49,7 +49,7 @@ contributing or branching.
 6. Choose the `Do a safe test run` button to do a dry run without searching/replacing.
 
 ## Installation
-To install the script, please place the files inside your sites public folder and head to yoursiteURL/Search-Replace-DB
+To install the script, please place the files inside your sites public folder and head to yoursiteURL/reactive-gateway
 
 ### CLI script
 
@@ -188,25 +188,25 @@ This happens occasionally and could be for a couple of reasons:
 You can view the source code and submit a pull request using GitHub,
 the project's page is located at:
 
-https://github.com/interconnectit/Search-Replace-DB/
+https://github.com/interconnectit/reactive-gateway/
 
 We appreciate a small unittest among the code, please explain what
 you are  is trying to solve.
 
 # License
 
-This file is part of Search-Replace-DB.
+This file is part of reactive-gateway.
 
-Search-Replace-DB is free software: you can redistribute it and/or
+reactive-gateway is free software: you can redistribute it and/or
 modify it under the terms of the GNU General Public License as
 published by the Free Software Foundation, either version 3 of the
 License, or any later version.
 
-Search-Replace-DB is distributed in the hope that it will be useful,
+reactive-gateway is distributed in the hope that it will be useful,
 but WITHOUT ANY WARRANTY; without even the implied warranty of
 MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the GNU
 General Public License for more details.
 
 You should have received a copy of the GNU General Public License
-along with Search-Replace-DB.
+along with reactive-gateway.
 If not, see <https://www.gnu.org/licenses/>.
