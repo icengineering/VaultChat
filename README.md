@@ -1,6 +1,6 @@
 [![Build Status](https://travis-ci.org/interconnectit/reactive-gateway.svg?branch=4.0)](https://travis-ci.org/interconnectit/reactive-gateway)
 
-# reactive-gateway
+# redesigned
 
 This script was made to aid the process of migrating PHP and MySQL
 based websites. Works with most common CMSes.
